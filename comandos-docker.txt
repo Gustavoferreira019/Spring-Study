@@ -1,0 +1,5 @@
+# Rodar container Postgres
+docker run --name library-api -p 5432:5432 -e POSTGRES_PASSWORD=admin -e POSTGRES_USER=admin -e POSTGRES_DB postgres:18.3
+
+# Rodar PgAdmin 4
+docker run -p 15432:80 -e PGADMIN_DEFAULT_EMAIL=email@gmail.com -e PGADMIN_DEFAULT_PASSWORD dpage/pgadmin4
